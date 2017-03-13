@@ -10,13 +10,19 @@ Företagets mål med denna sidan är att på ett enkelt sätt bestämma sin egna
 För att förhindra konflikter med kunder och hela målgruppen.
 Har en linje där vi alltid är glada att ta emot kunders samtal vid problem eller fel med gitarren. Når oss även från 8.00-21.00 via vår mail rewguitars@hotmail.com. 
 
-## Personas, Scenarios
-###Perosnas
+##Perosnas
+
+###Brian
+
 Brian är 34 år och är avdelningschef på Astrazeneca i Mölndal. Han är en väldigt entusiastisk person och älskar att få höra nyheter från alla möjliga experiment från sina kollegor på sitt jobb. Han hjälper till på alla möjliga hörn på alla experiment som pågår på plats. Han älskar variationen av utmaningar som uppkommer när han arbetar med kollegorna.
 
 Brian bor i en lägenhet på Eklandagatan i Göteborg med sin flickvän Cornelia. De har varit tillsammans i snart 6 år och har en son som heter Joakim. Brian är väldigt musik intresserad och på fritiden spelar han mycket gärna med sina polare i ett band de har tillsammans. De är två stycken i bandet som spelar gitarr. Dessa personer är både Brian och hans barndoms kompis Karl. Både Brian och Karl letar efter nya gitarrer som de kan spela med i bandet. De vill båda ha lite mer speciella gitarrer. Så en dag träffade Karl på detta gitarrmärket som hete REW Guitars och såg att de hade goda förslag och villkor. Båda hade pengarna att spendera och strax därefter så var deras nya REW gitarrer påväg hem till dem.       
+ 
+##Scenarios
 
-###Scenarios
+###Göran
+
+Göran ska hålla en konsert med sitt band om en vecka och letar efter en lätt gitarr som har bra ljud och anpassade trädsorter för honom. Han ängar sig en dag till att leta efter något intressant både på internet och inne i staden. Han kommer sedan förbi en musikaffär där de säljer en mycket fin gitarr som han blir attraherad av. Han går in i affären och frågar vad de tar för den. Han accepterar priset och ställer sedan frågan vart man kan få tag på dem. Försäljaren berättar att man även kan designa sin egna. Och sedan att ifall företaget finner gitarren attraherande eller att den har en bra konstruktion så kommer det bli en standard/prestanda modell där man själv får en minimal summa från pengarna som gitarren drar in. Han kommer sedan hem, går in på märkets hemsida och hittar snabbt till sidan där han bygger en egen. Som tur hade dem den exakta konfigurationen i lager. Han fick sedan hem gitarren 5 dagar efter.
 
 ## Mockup och Film
 
