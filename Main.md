@@ -26,5 +26,8 @@ Göran ska hålla en konsert med sitt band om en vecka och letar efter en lätt 
 
 ## Mockup och Film
 
-## Stilguide
 
+## Stilguide
+I denna stilguiden finns det inga specifika bilder som ska användas. Målet är att det ska se rent och lite "framtidsinriktat" ut. 
+Knapparna ska inte ha någon border utan bara text.
+Texten är bestämd att den ska vara Sitka Banner, bold italic, i obestämd färg.
