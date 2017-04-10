@@ -28,6 +28,13 @@ Göran ska hålla en konsert med sitt band om en vecka och letar efter en lätt 
 
 
 ## Stilguide
-I denna stilguiden finns det inga specifika bilder som ska användas. Målet är att det ska se rent och lite "framtidsinriktat" ut. 
-Knapparna ska inte ha någon border utan bara text.
-Texten är bestämd att den ska vara Sitka Banner, bold italic, i obestämd färg.
+
+I denna stilguiden finns det inga specifika bilder som ska användas. Målet är att det ska se rent och lite "modernare" ut. 
+Till headers så ska knapparna inte ha någon border utan bara text.
+
+### Mobil
+Texten ska vara Sitka Banner, bold italic, i obestämd färg. Mellan storlekarna 35, 30, 25, 20, 15 och 10.
+Viktigt att bilder går från kan till kant.
+
+### Desktop
+Texten ska vara Sitka Banner, bold italic, i obestämd färg. Mellan storlekarna 35, 30, 25, 20 och 15
