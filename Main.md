@@ -10,6 +10,8 @@ Företagets mål med denna sidan är att på ett enkelt sätt bestämma sin egna
 För att förhindra konflikter med kunder och hela målgruppen.
 Har en linje där vi alltid är glada att ta emot kunders samtal vid problem eller fel med gitarren. Når oss även från 8.00-21.00 via vår mail rewguitars@hotmail.com. 
 
+/ I denna uppgift kommer jag fokusera på de custom gitarrer som redan finns att beställa. Kommer även visa upp artister som använder sig utav märket, för att visa kunder att dessa gitarrer är bra. 
+
 ##Perosnas
 
 ###Brian
