@@ -37,4 +37,4 @@ Texten ska vara Sitka Banner, bold italic, i obestämd färg. Mellan storlekarna
 Viktigt att bilder går från kan till kant.
 
 ### Desktop
-Texten ska vara Sitka Banner, bold italic, i obestämd färg. Mellan storlekarna 35, 30, 25, 20 och 15
+Texten ska vara Sitka Banner, bold italic, i obestämd färg. Storleksmässigt så ska det vara 5 i skillnad från storlek 80 - 20
