@@ -41,7 +41,7 @@ Viktigt att bilder går från kan till kant.
 ### Desktop
 Texten ska vara Sitka Banner, bold italic, i obestämd färg. Storleksmässigt så ska det vara 5 i skillnad från storlek 80 - 20
 
-##Övrigt
+## Övrigt
 Mobil och Desktop har var och en, en egen speciell "egenskap".
 Mobil har en funktion som kallas nightmode.
 Desktop har bilder som inte finns på mobilenheten. 
